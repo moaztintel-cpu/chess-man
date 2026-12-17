@@ -1,0 +1,14 @@
+{
+  "name": "chess-arena-online-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket multiplayer server for Chess Arena",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "ws": "^8.18.0"
+  }
+}
